@@ -53,21 +53,10 @@ El diseño inicial se plantea como un esquema simple que muestre los elementos e
 La idea es que la pantalla principal tenga campos de entrada, un botón de cálculo y un área de resultados.  
 Este enfoque permite que el usuario entienda de inmediato cómo usar la aplicación, sin necesidad de instrucciones adicionales.  
 
-![Pantalla principal](https://github.com/aplacesabelle/Miapp/blob/main/imagen1.png)
+<img src="https://raw.githubusercontent.com/aplacesabelle/Miapp/main/pantalla.png" alt="Pantalla principal" width="400">
+
 
 ## Referencias
 - Ministerio de Energía de Chile. (2023, junio 29). *Estudio revela que el 73% del consumo energético de los hogares se destina a calefacción, climatización y agua caliente*. Gobierno de Chile. https://energia.gob.cl/noticias/nacional/estudio-revela-que-el-73-del-consumo-energetico-de-los-hogares-se-destina-calefaccionclimatizacion-y-agua-caliente  
 - Radio Bío Bío. (2019, junio 20). *Fracaso de la licitación de medidores inteligentes en Chile: controversia por costos y rechazo ciudadano*. BioBioChile. https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2019/03/11/bio-bio-asociacion-municipal-rechaza-instalar-medidores-inteligentes-por-falta-de-informacion.shtml  
 - Android Developers. (2019). *Enfoque de prioridad de Kotlin en Android*. Google. https://developer.android.com/kotlin/first?hl=es-419&utm_source  
-
-
-
-
-Referencias
-
-Ministerio de Energía de Chile. (2023, junio 29). Estudio revela que el 73% del consumo energético de los hogares se destina a calefacción, climatización y agua caliente. Gobierno de Chile. https://energia.gob.cl/noticias/nacional/estudio-revela-que-el-73-del-consumo-energetico-de-los-hogares-se-destina-calefaccionclimatizacion-y-agua-caliente
-Radio Bío Bío. (2019, junio 20). Fracaso de la licitación de medidores inteligentes en Chile: controversia por costos y rechazo ciudadano. BioBioChile. https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2019/03/11/bio-bio-asociacion-municipal-rechaza-instalar-medidores-inteligentes-por-falta-de-informacion.shtml
-Android Developers. (2019). Enfoque de prioridad de Kotlin en Android. Google. https://developer.android.com/kotlin/first?hl=es-419&utm_source
-
-
-
